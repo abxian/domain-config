@@ -1,10 +1,10 @@
 {
   "version": 1,
   "api_bases": [
-    "https://api.52nm.de:5443"
+    "https://api.010199.xyz:5443"
   ],
-  "sub_base": "https://api.52nm.de:5443",
-  "download_base": "https://sxy.52nm.de:5443",
-  "revision": 1795760925078028,
-  "updated_at": "2026-11-27T06:28:45+00:00"
+  "sub_base": "https://api.010199.xyz:5443",
+  "download_base": "https://sxy.010199.xyz:5443",
+  "revision": 1798067343996653,
+  "updated_at": "2026-12-23T23:09:03+00:00"
 }
