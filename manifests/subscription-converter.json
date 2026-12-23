@@ -1,8 +1,8 @@
 {
   "endpoints": {
-    "web": "https://sub.52nm.de:5443/",
-    "api": "https://sub.52nm.de:5443/sub"
+    "web": "https://sub.010199.xyz:5443/",
+    "api": "https://sub.010199.xyz:5443/sub"
   },
-  "revision": 1795833490174880,
-  "updated_at": "2026-11-28T02:38:10+00:00"
+  "revision": 1798067343997090,
+  "updated_at": "2026-12-23T23:09:03+00:00"
 }
